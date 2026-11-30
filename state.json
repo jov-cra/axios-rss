@@ -4478,6 +4478,13 @@
       "t": "America's new bargain hunt",
       "v": "v5"
     },
+    "https://www.axios.com/2026/11/27/state-income-taxes-high-earners": {
+      "desk": "economy",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-11-30",
+      "t": "Tax the rich takes off, sort of",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/11/27/vance-rubio-trump-downside-2028": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
@@ -4525,6 +4532,69 @@
       "m": "claude-haiku-5-5",
       "seen": "2026-11-30",
       "t": "Spain ousts Europe's leading left-wing voice",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/11/30/ai-fed-rates-monetary-policy": {
+      "desk": "economy",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-11-30",
+      "t": "What a wobbling stock market means for Fed rate hikes",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/11/30/college-board-possible-cyberattack-ai": {
+      "desk": "technology",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-11-30",
+      "t": "SAT, college aid hub probes possible cyberattack",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/11/30/democrats-border-immigration-asylum": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-11-30",
+      "t": "Dems' coming border war",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-11-30",
+      "t": "Exclusive: New FBI program targets AI cyberattacks",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/11/30/inside-this-weeks-jensen-palooza-on-the-hill": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-11-30",
+      "t": "Jensen Huang got his CEO job back. Now he has to survive Capitol Hill.",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-11-30",
+      "t": "House Democrats fume as GOP cuts Intelligence Committee out of Jensen Huang briefing",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-11-30",
+      "t": "Anthropic CEO delays model training, urges AI guardrails",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/11/30/supreme-court-ar-15-assault-weapons-bans": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-11-30",
+      "t": "What's at stake in the Supreme Court's review of AR-15 bans",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government": {
+      "desk": "world",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-11-30",
+      "t": "Trump to Axios: Israel shouldn't attack Iran before new government is formed",
       "v": "v5"
     },
     "https://www.axios.com/local/austin/2026/11/04/how-texas-went-democratic": {
