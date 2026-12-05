@@ -4627,6 +4627,13 @@
       "t": "Scoop: Vance meets Qatari, Emirati officials to coordinate Iran outreach",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/05/border-wall-texas-massacre-site-latinos-lynching": {
+      "desk": "society",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-05",
+      "t": "Trump's border wall puts access to a Texas Rangers massacre site in doubt",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/05/china-reportedly-fired-satellite-weapon-space": {
       "desk": "defense",
       "m": "claude-haiku-5-5",
@@ -4639,6 +4646,13 @@
       "m": "claude-haiku-5-5",
       "seen": "2026-12-05",
       "t": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-05",
+      "t": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/05/trump-mike-waltz-white-house-press-secretary": {
