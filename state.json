@@ -4564,6 +4564,55 @@
       "t": "Why Waltz's move from the U.N. to press secretary is actually a promotion",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/06/advent-calendar-viral-videos-beauty": {
+      "desk": "business",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-06",
+      "t": "Advent calendar craze takes over social media, holiday shopping",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-06",
+      "t": "Exclusive: The NSA's secret scramble to slow down AI",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-06",
+      "t": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-06",
+      "t": "Chuck Schumer won't seek reelection in 2028",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/06/schumer-trump-lame-duck": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-06",
+      "t": "Behind the Curtain: Two lame ducks",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/06/vance-strategy-2028-trump": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-06",
+      "t": "How Vance will play his cards in the run-up to 2028",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/06/white-house-venezuela-machado-oil": {
+      "desk": "world",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-06",
+      "t": "Scoop: White House warns Venezuela's Machado not to interfere with oil deals",
+      "v": "v5"
+    },
     "https://www.axios.com/local/austin/2026/11/04/how-texas-went-democratic": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
