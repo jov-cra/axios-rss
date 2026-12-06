@@ -4564,6 +4564,13 @@
       "t": "Why Waltz's move from the U.N. to press secretary is actually a promotion",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/06/2026-ads-2028-clues": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-06",
+      "t": "2026 midterm ads offer clues to 2028 strategies",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/06/advent-calendar-viral-videos-beauty": {
       "desk": "business",
       "m": "claude-haiku-5-5",
@@ -4590,6 +4597,27 @@
       "m": "claude-haiku-5-5",
       "seen": "2026-12-06",
       "t": "Chuck Schumer won't seek reelection in 2028",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/06/gop-2028-presidential-election-jump-ball": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-06",
+      "t": "Why the GOP presidential primary is a \"jump ball\"",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu": {
+      "desk": "world",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-06",
+      "t": "Israel's Eisenkot says he's formed a government, vote expected this week",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/06/ro-khanna-2028-thirstiest-prospect": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-06",
+      "t": "2028's thirstiest presidential prospect: Ro Khanna",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/06/schumer-trump-lame-duck": {
