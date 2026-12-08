@@ -20,6 +20,10 @@
       "seen": "2026-11-25",
       "u": "https://datawrapper.dwcdn.net/QkC47/full.png"
     },
+    "https://datawrapper.dwcdn.net/aJMW3/fallback.png": {
+      "seen": "2026-12-08",
+      "u": "https://datawrapper.dwcdn.net/aJMW3/full.png"
+    },
     "https://datawrapper.dwcdn.net/c1Lb6/fallback.png": {
       "seen": "2026-12-08",
       "u": "https://datawrapper.dwcdn.net/c1Lb6/full.png"
@@ -4539,11 +4543,102 @@
       "t": "Trump says a shutdown would force U.S. troops home. Pentagon guidance says otherwise.",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/08/abdul-el-sayed-president-aoc-2028": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-08",
+      "t": "Liberals eye El-Sayed presidential bid",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/08/aoc-house-district-dsa-mamdani-queens-nyc-2028": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-08",
+      "t": "AOC's House district is poised to elevate the next national DSA superstar",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/08/aoc-senate-2028-president": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-08",
+      "t": "AOC says she'll run for Senate in New York in 2028",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/08/aoc-senate-run-2028-president-ny": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-08",
+      "t": "AOC is running for Senate. Some supporters still see a future president.",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/08/billionaires-moonshot-wealth-ubs": {
+      "desk": "business",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-08",
+      "t": "Meet the \"moonshot billionaires\"",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/08/fed-rate-hike-policy-preview": {
+      "desk": "economy",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-08",
+      "t": "What to expect from this week's Fed meeting",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era": {
+      "desk": "world",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-08",
+      "t": "For the first time since Nazi Germany, the far right will run a German state",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/08/government-shutdown-congress-iran-republicans-democrats": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-08",
+      "t": "Why the shutdown no one wants could still happen",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-08",
+      "t": "NSA says it's collaborating with AI labs against foreign threats",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/08/nvidia-china-mellanox-deepseek-jensen": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-08",
+      "t": "Nvidia's secret deal with China",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/08/power-after-permitting-fight": {
+      "desk": "energy_climate",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-08",
+      "t": "Where power lies after the permitting fight",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/08/schumer-trump-senate-project-2028": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
       "seen": "2026-12-08",
       "t": "Schumer's Project 2029",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/08/trump-mike-waltz-white-house-comms": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-08",
+      "t": "Trump's White House messaging reboot starts with a new press secretary",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/08/you-control-you-book-release": {
+      "desk": "society",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-08",
+      "t": "Big reason for hope",
       "v": "v5"
     },
     "https://www.axios.com/local/austin/2026/11/04/how-texas-went-democratic": {
