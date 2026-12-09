@@ -4655,11 +4655,46 @@
       "t": "Big reason for hope",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/09/aoc-senate-ai-populism-big-tech": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-09",
+      "t": "AOC's Senate bid could give Silicon Valley's critics a powerful new platform",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/09/nvidia-huang-crisis-stock": {
+      "desk": "technology",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-09",
+      "t": "Nvidia's premature victory lap: 5 revelations since Huang's reinstatement",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/09/san-francisco-ai-boom-awe-dread": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-09",
+      "t": "Inside San Francisco's twin feelings of AI awe and dread as a city living years in the future",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/09/senate-republicans-moreno-nrsc-2028": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
       "seen": "2026-12-09",
       "t": "PIPs for Congress: Senate GOP raises the bar for 2028",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/09/spotify-wrapped-2026-audio-twins": {
+      "desk": "technology",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-09",
+      "t": "Spotify's musical matchmaking leaves listeners wanting more",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-09",
+      "t": "Exclusive: The Trump administration is recruiting AI engineers to defend federal systems",
       "v": "v5"
     },
     "https://www.axios.com/local/austin/2026/11/04/how-texas-went-democratic": {
