@@ -4690,11 +4690,109 @@
       "t": "Exclusive: The Trump administration is recruiting AI engineers to defend federal systems",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-10",
+      "t": "Scoop: Hidden AI hacking wave hits thousands, far exceeding public disclosures",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/10/ai-nsa-safety-offices": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-10",
+      "t": "Behind the Curtain: Unsafe AI houses",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/10/cpi-inflation-november-fed": {
+      "desk": "economy",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-10",
+      "t": "U.S. inflation cools sharply as gasoline prices drop",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/10/eisenkot-israel-foreign-national-security-shifts": {
+      "desk": "world",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-10",
+      "t": "Eisenkot's incoming government vows major break from Netanyahu's policies",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/10/eisenkot-trump-call-white-house-visit": {
+      "desk": "world",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-10",
+      "t": "Trump invites Eisenkot to White House, he tells Axios",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/10/house-democrats-energy-agenda-permitting": {
+      "desk": "energy_climate",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-10",
+      "t": "House Democrats plot energy agenda after permitting split",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/10/inflation-consumer-price-index-november-2026": {
+      "desk": "economy",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-10",
+      "t": "Americans get inflation relief — with a catch",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in": {
+      "desk": "world",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-10",
+      "t": "Eisenkot unseats Netanyahu to become Israeli prime minister",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/10/luigi-mangione-judge-decides-state-murder-case": {
+      "desk": "society",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-10",
+      "t": "Luigi Mangione state murder case can proceed, judge rules",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/10/mike-johnson-house-republicans-revolt-college-sports-fisa": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-10",
+      "t": "GOP revolt stymies Mike Johnson's final legislative push",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-10",
+      "t": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/10/payroll-delays-states-cyber-incident": {
+      "desk": "technology",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-10",
+      "t": "States report payroll disruptions amid cyber threat avalanche",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/10/thune-senate-government-shutdown-farm-bill-ndaa": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
       "seen": "2026-12-10",
       "t": "Thune's nightmare before Christmas",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/10/trump-justice-department-prison-protections-lgbtq": {
+      "desk": "society",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-10",
+      "t": "DOJ wants to rewrite LGBTQ prison rape standards. Here's what's at stake",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/10/women-contenders-president-2028": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-10",
+      "t": "The shrinking field of women White House contenders",
       "v": "v5"
     },
     "https://www.axios.com/local/austin/2026/11/04/how-texas-went-democratic": {
