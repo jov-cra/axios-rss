@@ -4609,6 +4609,41 @@
       "t": "Exclusive: Visa CEO Ryan McInerney elected Business Roundtable chair",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/14/ai-democrats-congress-guardrails-ad-safety-freeze": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-14",
+      "t": "Scoop: House Dems hit with early pressure for AI crackdown",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-14",
+      "t": "NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/14/exclusive-trump-influencer-alex-bruesewitz-warns-gop-you-flunked-social-media-during-midterms": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-14",
+      "t": "Exclusive: Trump influencer Alex Bruesewitz warns GOP: You flunked social media during midterms",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/14/grenell-habba-kennedy-center-case": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-14",
+      "t": "White House counsel clears Grenell of wrongdoing in pay-for-play Kennedy Center case",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/14/vances-holiday-charm-offensive-has-an-eye-on-2028": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-14",
+      "t": "Vance's holiday charm offensive has an eye on 2028",
+      "v": "v5"
+    },
     "https://www.axios.com/local/austin/2026/11/04/how-texas-went-democratic": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
@@ -4642,6 +4677,13 @@
       "m": "claude-haiku-5-5",
       "seen": "2026-11-25",
       "t": "Florida stayed red in a blue wave. But look at what happened in Hispanic precincts.",
+      "v": "v5"
+    },
+    "https://www.axios.com/local/new-orleans/2026/12/14/supreme-court-ten-commandments-schools-texas-louisiana": {
+      "desk": "society",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-14",
+      "t": "Supreme Court lets Louisiana, Texas mandate Ten Commandments in public schools",
       "v": "v5"
     },
     "https://www.axios.com/local/phoenix/2026/10/31/doj-arizona-voter-registration-probe-election": {
