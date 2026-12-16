@@ -4588,6 +4588,13 @@
       "t": "AI's \"beat China\" doctrine is starting to crack as the U.S. lead widens",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/16/christmas-2026-food-prices-dinner-expensive": {
+      "desk": "economy",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-16",
+      "t": "What's pricier — and cheaper — on America's Christmas table",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/16/fed-labor-market-bowman-williams": {
       "desk": "economy",
       "m": "claude-haiku-5-5",
@@ -4609,11 +4616,25 @@
       "t": "Holiday spending is off to a strong start",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/16/henry-cuellar-house-ethics-trump-pardon": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-16",
+      "t": "House Ethics recommends censuring pardoned Democrat Henry Cuellar",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/16/holiday-bonus-christmas-pay": {
       "desk": "business",
       "m": "claude-haiku-5-5",
       "seen": "2026-12-16",
       "t": "Bonus scrooges: Holiday payouts shrink amid a tougher job market",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/16/iran-srivastava-negotiations-vance-bessent-trump": {
+      "desk": "world",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-16",
+      "t": "Accused fraudster used as conduit to Iran met with Vance and Bessent",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/16/mark-warner-senate-intelligence-ai-review-41": {
