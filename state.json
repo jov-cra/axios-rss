@@ -4609,6 +4609,13 @@
       "t": "AG Blanche says he has no knowledge on Alice Huang indictment",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/17/epstein-files-veto-trump-congress-lawsuit-courts-victims": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-17",
+      "t": "Epstein files fight enters a new phase after Trump's veto defeat",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/17/gpt-astra-lip-reading-shredded-documents-privacy": {
       "desk": "ai",
       "m": "claude-haiku-5-5",
@@ -4642,6 +4649,13 @@
       "m": "claude-haiku-5-5",
       "seen": "2026-12-17",
       "t": "Lutnick faces Congress over Nvidia chip-smuggling allegations",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/17/scoop-trump-hires-true-maga-warrior-caroline-wren": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-17",
+      "t": "Scoop: Trump hires \"true MAGA warrior\" Caroline Wren",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/17/senate-lutnick-hearing-commerce-nvidia": {
