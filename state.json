@@ -4595,6 +4595,20 @@
       "t": "Exclusive: GOP should embrace enhanced Obamacare subsidies, Trump pollster finds",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/17/gpt-astra-lip-reading-shredded-documents-privacy": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-17",
+      "t": "Shredded documents and silent conversations: Inside AI's age of exposure",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/17/health-care-medicare-high-costs-countries": {
+      "desk": "health",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-17",
+      "t": "How Medicare fails at containing health costs compared with other countries",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/17/house-democrats-ice-markwayne-mullin": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
@@ -4609,11 +4623,39 @@
       "t": "\"They capitulated\": House Democrats' tea party is off to a rough start",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick": {
+      "desk": "technology",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-17",
+      "t": "Lutnick faces Congress over Nvidia chip-smuggling allegations",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/17/senate-lutnick-hearing-commerce-nvidia": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-17",
+      "t": "Senate Republicans sharpen their knives for Lutnick",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
       "seen": "2026-12-17",
       "t": "Trump vetoes bill calling for release of more Epstein files",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/17/trump-epstein-veto-statement": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-17",
+      "t": "Why Trump said he vetoed the Epstein files bill",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/17/trump-national-guard-dc-deployment-democratic-governor": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-17",
+      "t": "How Democratic governors could test Trump's National Guard deployment",
       "v": "v5"
     },
     "https://www.axios.com/local/austin/2026/11/04/how-texas-went-democratic": {
