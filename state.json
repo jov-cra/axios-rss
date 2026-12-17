@@ -4595,6 +4595,20 @@
       "t": "Exclusive: GOP should embrace enhanced Obamacare subsidies, Trump pollster finds",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-17",
+      "t": "Anthropic reveals trove of biological targets identified by AI",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-17",
+      "t": "AG Blanche says he has no knowledge on Alice Huang indictment",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/17/gpt-astra-lip-reading-shredded-documents-privacy": {
       "desk": "ai",
       "m": "claude-haiku-5-5",
@@ -4644,6 +4658,20 @@
       "t": "Trump vetoes bill calling for release of more Epstein files",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/17/trump-epstein-files-veto-how-congress-override": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-17",
+      "t": "How Congress can override Trump's Epstein files veto",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/17/trump-epstein-files-veto-republican-react-rage": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-17",
+      "t": "\"Disgust\": Republicans rage over Trump's Epstein act veto",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/17/trump-epstein-veto-statement": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
@@ -4651,11 +4679,25 @@
       "t": "Why Trump said he vetoed the Epstein files bill",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/17/trump-fires-tammy-bruce-un": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-17",
+      "t": "Trump fires Tammy Bruce from her UN post",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/17/trump-national-guard-dc-deployment-democratic-governor": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
       "seen": "2026-12-17",
       "t": "How Democratic governors could test Trump's National Guard deployment",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-17",
+      "t": "Trump's Epstein veto overridden by House",
       "v": "v5"
     },
     "https://www.axios.com/local/austin/2026/11/04/how-texas-went-democratic": {
