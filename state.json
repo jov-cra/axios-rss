@@ -4595,6 +4595,34 @@
       "t": "Trump's Epstein veto overridden by House",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/18/health-coverage-cuts-spouses": {
+      "desk": "health",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-18",
+      "t": "Soaring health costs are splitting up some couples' insurance coverage",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates": {
+      "desk": "economy",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-18",
+      "t": "The U.S. economy may not be in a recession, but the housing market is",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/18/natural-gas-gaining-ground-democrats": {
+      "desk": "energy_climate",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-18",
+      "t": "How natural gas is gaining ground among Democrats",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/18/rosa-delauro-the-axios-show-trump": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-18",
+      "t": "\"The Axios Show\": How Rep. DeLauro picks her battles with Trump",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/18/senate-republicans-lutnick-congress-trump": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
