@@ -4595,11 +4595,25 @@
       "t": "Trump's Epstein veto overridden by House",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/18/commerce-department-entity-list-nvidia-howard-lutnick": {
+      "desk": "technology",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-18",
+      "t": "Commerce Department adds dozens of foreign companies to blacklist",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/18/cory-mills-house-ethics-doj-misconduct": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
       "seen": "2026-12-18",
       "t": "House Ethics refers Cory Mills to DOJ after sweeping misconduct probe",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/18/hassan-burgum-interior-data-centers-ai": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-18",
+      "t": "Scoop: Hassan targets Burgum over AI and data centers",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/18/health-coverage-cuts-spouses": {
@@ -4616,6 +4630,13 @@
       "t": "The U.S. economy may not be in a recession, but the housing market is",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/18/luigi-mangione-sentenced-ceo-killing": {
+      "desk": "society",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-18",
+      "t": "Mangione sentenced to more than 35 years in UnitedHealthcare CEO's killing",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/18/natural-gas-gaining-ground-democrats": {
       "desk": "energy_climate",
       "m": "claude-haiku-5-5",
@@ -4628,6 +4649,13 @@
       "m": "claude-haiku-5-5",
       "seen": "2026-12-18",
       "t": "\"The Axios Show\": How Rep. DeLauro picks her battles with Trump",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/18/schumer-senate-republicans-trump": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-18",
+      "t": "Schumer plans 100 days of temptation for Senate Republicans",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/18/senate-republicans-lutnick-congress-trump": {
