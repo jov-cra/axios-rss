@@ -4521,6 +4521,13 @@
       "t": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/19/congress-china-ai-national-debt-social-security": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-19",
+      "t": "Unavoidable reckonings coming for Congress",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare": {
       "desk": "ai",
       "m": "claude-haiku-5-5",
