@@ -4514,6 +4514,34 @@
       "t": "Bitter fights overshadow late breakthroughs in GOP's final sprint",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-19",
+      "t": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-19",
+      "t": "The security nightmare hiding inside OpenAI's Skydive",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/19/trump-eisenkot-meeting-agenda": {
+      "desk": "world",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-19",
+      "t": "Trump looks to chart post-Bibi course in first meeting with Eisenkot",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/19/us-population-shrinks-wwii-immigration-states": {
+      "desk": "economy",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-19",
+      "t": "17 states shrink amid Trump's immigration crackdown, the most since World War II",
+      "v": "v5"
+    },
     "https://www.axios.com/local/austin/2026/11/04/how-texas-went-democratic": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
