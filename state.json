@@ -4325,6 +4325,20 @@
       "t": "17 states shrink amid Trump's immigration crackdown, the most since World War II",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/20/americas-competing-visions-jesus-ai-age-hollywood": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-20",
+      "t": "America's competing visions of Jesus enter the AI age",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-20",
+      "t": "Anthropic's critics say it's trying to keep the next AI breakthrough for itself",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/20/christmas-tree-farms-rising-costs": {
       "desk": "economy",
       "m": "claude-haiku-5-5",
@@ -4337,6 +4351,20 @@
       "m": "claude-haiku-5-5",
       "seen": "2026-12-20",
       "t": "Democrats target SpaceX in final days of Congress",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/20/eisenkots-message-to-trump-first-meeting": {
+      "desk": "world",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-20",
+      "t": "Eisenkot's message to Trump: I won't BS you",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/20/elissa-slotkin-ai-911-congress-regulation": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-20",
+      "t": "Axios interview: Sen. Elissa Slotkin warns of cyber 9/11, prods Congress to act",
       "v": "v5"
     },
     "https://www.axios.com/local/austin/2026/11/04/how-texas-went-democratic": {
