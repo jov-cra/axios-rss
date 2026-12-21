@@ -4241,11 +4241,46 @@
       "t": "Vance allies think Murdoch outlets are trying to sabotage the VP",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/21/measles-vaccines-adults-protection": {
+      "desk": "health",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-21",
+      "t": "Some adults may need more measles protection",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/21/netanyahu-claims-ordered-iran-strike-eisenkot": {
+      "desk": "world",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-21",
+      "t": "Netanyahu claims he ordered Iran strike on eve of Eisenkot's swearing-in",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model": {
       "desk": "ai",
       "m": "claude-haiku-5-5",
       "seen": "2026-12-21",
       "t": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-21",
+      "t": "SCOOP: OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/21/spread-wealth-stocks-trump-accounts": {
+      "desk": "economy",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-21",
+      "t": "Behind the Curtain: How to spread American wealth",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/21/students-2028-poll-el-sayed-vance": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-21",
+      "t": "Exclusive poll: El-Sayed, Vance top college students' '28 picks",
       "v": "v5"
     },
     "https://www.axios.com/local/austin/2026/11/04/how-texas-went-democratic": {
