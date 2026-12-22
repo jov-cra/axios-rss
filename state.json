@@ -4199,11 +4199,46 @@
       "t": "Scoop: Trump \"attaboy\" call for former aide Johnny McEntee amid 2028 buzz",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/22/ai-chatbots-santa-claus": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-22",
+      "t": "When Santa becomes a chatbot",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-22",
+      "t": "Scoop: Anthropic's AI pause isn't actually slowing it down",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/22/assassinated-scientist-iran-chemical-weapons": {
       "desk": "defense",
       "m": "claude-haiku-5-5",
       "seen": "2026-12-22",
       "t": "Assassinated scientist led Iran's chemical weapons effort, sources say",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/22/health-care-costs-unfinished-business-congress": {
+      "desk": "health",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-22",
+      "t": "The unfinished business on health care costs",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/22/national-popular-vote-compact-electoral-college": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-22",
+      "t": "Scoop: GOP mobilizes to save Electoral College",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/22/vance-2028-turning-point-republican-critics": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-22",
+      "t": "Vance under siege after tough Turning Point",
       "v": "v5"
     },
     "https://www.axios.com/local/austin/2026/11/04/how-texas-went-democratic": {
