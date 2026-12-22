@@ -4220,6 +4220,13 @@
       "t": "Assassinated scientist led Iran's chemical weapons effort, sources say",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/22/cdc-measles-plan-elimination-status": {
+      "desk": "health",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-22",
+      "t": "The U.S. lost measles elimination status. The CDC pitched a plan to get it back.",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/22/health-care-costs-unfinished-business-congress": {
       "desk": "health",
       "m": "claude-haiku-5-5",
@@ -4232,6 +4239,34 @@
       "m": "claude-haiku-5-5",
       "seen": "2026-12-22",
       "t": "Scoop: GOP mobilizes to save Electoral College",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-22",
+      "t": "Trump bets old laws can contain new AI threats",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/22/trump-eisenkot-meeting-netanyahu": {
+      "desk": "world",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-22",
+      "t": "Trump to size up Eisenkot and his staying power at their first meeting",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-22",
+      "t": "Exclusive: Trump names Jarrod Agen as White House communications director",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/22/trump-red-cross-sale-presidents-library-foundation": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-22",
+      "t": "Red Cross blindsided by Trump's plan to buy its headquarters",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/22/vance-2028-turning-point-republican-critics": {
