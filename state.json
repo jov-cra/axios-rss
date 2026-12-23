@@ -4248,6 +4248,20 @@
       "t": "Vance under siege after tough Turning Point",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/23/ai-encryption-survival-clock": {
+      "desk": "technology",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-23",
+      "t": "Scoop: New AI breakthroughs cut encryption's survival clock",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/23/democrats-trump-red-cross-white-house": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-23",
+      "t": "Democrats draw a line at the Red Cross",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/23/eisenkot-trump-iran-chemical-weapons": {
       "desk": "world",
       "m": "claude-haiku-5-5",
@@ -4260,6 +4274,34 @@
       "m": "claude-haiku-5-5",
       "seen": "2026-12-23",
       "t": "Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate": {
+      "desk": "energy_climate",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-23",
+      "t": "Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-23",
+      "t": "Why AI giants publicize their own nightmares",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/23/trump-china-chips-veto": {
+      "desk": "technology",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-23",
+      "t": "Trump warns China chip curbs could force trade war, hinting at veto",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/23/vance-luke-schroeder-taylor-van-kirk": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-23",
+      "t": "Exclusive: Taylor Van Kirk leaves V.P. office for private sector",
       "v": "v5"
     },
     "https://www.axios.com/local/austin/2026/11/04/how-texas-went-democratic": {
