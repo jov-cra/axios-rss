@@ -4304,6 +4304,13 @@
       "t": "Exclusive: Taylor Van Kirk leaves V.P. office for private sector",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire": {
+      "desk": "world",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-23",
+      "t": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
+      "v": "v5"
+    },
     "https://www.axios.com/local/austin/2026/11/04/how-texas-went-democratic": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
