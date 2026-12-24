@@ -4241,11 +4241,32 @@
       "t": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/24/instagram-senate-talarico-el-sayed-tiktok": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-24",
+      "t": "The Senate's new Instagram celebrities",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks": {
+      "desk": "technology",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-24",
+      "t": "Santa's new helpers: Robots, AI and autonomous trucks",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/24/spacex-admits-throttling-ukraine-starlink": {
       "desk": "technology",
       "m": "claude-haiku-5-5",
       "seen": "2026-12-24",
       "t": "SpaceX admits to throttling Ukraine's Starlink, hampering its defenses",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/24/superintelligence-were-not-ready": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-24",
+      "t": "Superintelligence is here, and we're not ready",
       "v": "v5"
     },
     "https://www.axios.com/local/austin/2026/11/04/how-texas-went-democratic": {
