@@ -4073,6 +4073,13 @@
       "t": "Americans are arming up for an uncertain 2027",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander": {
+      "desk": "defense",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-26",
+      "t": "IDF targets Hezbollah's top military commander, Israeli officials say",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/26/kwanzaa-holiday-black-history": {
       "desk": "society",
       "m": "claude-haiku-5-5",
