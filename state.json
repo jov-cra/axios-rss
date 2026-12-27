@@ -4010,6 +4010,34 @@
       "t": "AI is done waiting for your prompts, heralding a new era",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion": {
+      "desk": "technology",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-27",
+      "t": "Exclusive: Trump warns chip bill could lead to World War III",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill": {
+      "desk": "technology",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-27",
+      "t": "Trump reverses course, says he will not sign chip export bill",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-27",
+      "t": "Trump wants to stop Americans from sending money to Somalia",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks": {
+      "desk": "world",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-27",
+      "t": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/27/women-congress-republicans-democrats-record-number": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
