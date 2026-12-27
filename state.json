@@ -3996,6 +3996,27 @@
       "t": "Kwanzaa turns 60 amid renewed battles over Black history and identity",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/27/cancer-vaccines-2026": {
+      "desk": "health",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-27",
+      "t": "Cancer treatments leapt forward in 2026",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-27",
+      "t": "AI is done waiting for your prompts, heralding a new era",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/27/women-congress-republicans-democrats-record-number": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-27",
+      "t": "GOP women call out \"boys' club\" after midterm losses",
+      "v": "v5"
+    },
     "https://www.axios.com/local/denver/2026/11/09/democrats-whats-next-conference-denver-2028": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
