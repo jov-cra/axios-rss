@@ -31,6 +31,10 @@
     "https://datawrapper.dwcdn.net/fkfzQ/fallback.png": {
       "seen": "2026-11-17",
       "u": "https://datawrapper.dwcdn.net/fkfzQ/full.png"
+    },
+    "https://datawrapper.dwcdn.net/hlTrr/fallback.png": {
+      "seen": "2026-12-28",
+      "u": "https://datawrapper.dwcdn.net/hlTrr/full.png"
     }
   },
   "verdict": {
@@ -3905,11 +3909,95 @@
       "t": "GOP women call out \"boys' club\" after midterm losses",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/28/ai-labs-politics-public-china": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-28",
+      "t": "How to master AI's five parallel universes",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/28/china-russia-cuba-us-strikes": {
+      "desk": "world",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-28",
+      "t": "China, Russia condemn U.S. strikes on Cuba, pledge support for Havana",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/28/cuba-drone-program-us-strikes": {
+      "desk": "defense",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-28",
+      "t": "Photos show Cuba's \"somewhat crude\" drone arsenal",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/28/cuba-trump-attack-strike-weapons": {
+      "desk": "defense",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-28",
+      "t": "Trump cites Cuba's weapons development in defending U.S. strikes",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response": {
+      "desk": "world",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-28",
+      "t": "Cuba severs diplomatic ties with U.S. after \"completely unjustified\" attack",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/28/electricity-trends-energy-permitting": {
+      "desk": "energy_climate",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-28",
+      "t": "The electricity trends driving America's energy future",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/28/muslim-lds-sikh-hate-crimes-2026": {
+      "desk": "society",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-28",
+      "t": "Exclusive: Hate crimes jump in multiple categories in 2026",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/28/religion-schools-classroom-midterms-evangelicals": {
+      "desk": "society",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-28",
+      "t": "Democrats wield new power over public school classrooms",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/28/trump-cuba-attack-strikes-drones": {
       "desk": "defense",
       "m": "claude-haiku-5-5",
       "seen": "2026-12-28",
       "t": "Trump orders \"precision strikes\" on attack drone sites in Cuba",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/28/trump-cuba-congress-war-powers": {
+      "desk": "defense",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-28",
+      "t": "Trump, lawmakers clash over Cuba strike notifications",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions": {
+      "desk": "world",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-28",
+      "t": "Trump's Cuba strikes draw Republican cheers and rebukes",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/28/trump-cuba-strikes-iran-war-rhetoric": {
+      "desk": "world",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-28",
+      "t": "Trump is talking about Cuba like he talked about Iran",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/28/trump-cuba-strikes-us-energy-threat": {
+      "desk": "energy_climate",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-28",
+      "t": "Energy analysts are skeptical of White House claims that Cuba posed risks to U.S. energy",
       "v": "v5"
     },
     "https://www.axios.com/local/denver/2026/11/09/democrats-whats-next-conference-denver-2028": {
