@@ -12,6 +12,10 @@
       "seen": "2026-11-19",
       "u": "https://datawrapper.dwcdn.net/JeWVK/full.png"
     },
+    "https://datawrapper.dwcdn.net/PkI87/fallback.png": {
+      "seen": "2026-12-29",
+      "u": "https://datawrapper.dwcdn.net/PkI87/full.png"
+    },
     "https://datawrapper.dwcdn.net/QkC47/fallback.png": {
       "seen": "2026-11-25",
       "u": "https://datawrapper.dwcdn.net/QkC47/full.png"
@@ -3907,6 +3911,41 @@
       "m": "claude-haiku-5-5",
       "seen": "2026-12-29",
       "t": "Energy analysts are skeptical of White House claims that Cuba posed risks to U.S. energy",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-29",
+      "t": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/29/josh-shapiro-minimum-wage-2028-pennsylvania": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-29",
+      "t": "Shapiro faces the left in first big 2028 test",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/29/stocks-5-key-questions-2027": {
+      "desk": "business",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-29",
+      "t": "Five key questions the market faces in 2027",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/29/supreme-court-reform-democrats-congress": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-29",
+      "t": "Democrats' Supreme Court reform push gains midterm momentum",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/29/trump-cuba-attack-regime-change": {
+      "desk": "defense",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-29",
+      "t": "\"He got a taste for blood\": Inside Trump's Cuba attack plans",
       "v": "v5"
     },
     "https://www.axios.com/local/denver/2026/11/09/democrats-whats-next-conference-denver-2028": {
