@@ -3913,6 +3913,13 @@
       "t": "Energy analysts are skeptical of White House claims that Cuba posed risks to U.S. energy",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-29",
+      "t": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool": {
       "desk": "ai",
       "m": "claude-haiku-5-5",
@@ -3946,6 +3953,20 @@
       "m": "claude-haiku-5-5",
       "seen": "2026-12-29",
       "t": "\"He got a taste for blood\": Inside Trump's Cuba attack plans",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/29/trump-cuba-strikes-un-security-council-mike-waltz": {
+      "desk": "world",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-29",
+      "t": "U.S. allies and foes unite at UN against Trump's Cuba strikes",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel": {
+      "desk": "world",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-29",
+      "t": "Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran",
       "v": "v5"
     },
     "https://www.axios.com/local/denver/2026/11/09/democrats-whats-next-conference-denver-2028": {
