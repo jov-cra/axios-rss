@@ -20,6 +20,10 @@
       "seen": "2026-11-25",
       "u": "https://datawrapper.dwcdn.net/QkC47/full.png"
     },
+    "https://datawrapper.dwcdn.net/UgNyC/fallback.png": {
+      "seen": "2026-12-30",
+      "u": "https://datawrapper.dwcdn.net/UgNyC/full.png"
+    },
     "https://datawrapper.dwcdn.net/aJMW3/fallback.png": {
       "seen": "2026-12-16",
       "u": "https://datawrapper.dwcdn.net/aJMW3/full.png"
@@ -3932,6 +3936,48 @@
       "m": "claude-haiku-5-5",
       "seen": "2026-12-30",
       "t": "White House: US prepared to \"destroy\" space threats",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/30/ai-language-models-drive-car-test": {
+      "desk": "ai",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-30",
+      "t": "AI models are teaching themselves to drive real cars",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/30/google-trends-2026-iran-world-cup-trump-ai": {
+      "desk": "society",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-30",
+      "t": "The stories that captured America's attention in 2026",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/30/ipo-market-spacex-anthropic-openai": {
+      "desk": "business",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-30",
+      "t": "The 2026 IPO market was top-heavy",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/30/medicare-for-all-democrats-2028-presidential-primary": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-30",
+      "t": "Medicare for All faces an uncertain 2028 fate among Democrats",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement": {
+      "desk": "technology",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-30",
+      "t": "Snap joins Meta in striking historic social media settlement over child safety",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire": {
+      "desk": "world",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-30",
+      "t": "Trump and Putin discuss final steps of fragile holiday truce",
       "v": "v5"
     },
     "https://www.axios.com/local/denver/2026/11/09/democrats-whats-next-conference-denver-2028": {
