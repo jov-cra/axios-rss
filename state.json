@@ -3973,6 +3973,20 @@
       "t": "Snap joins Meta in striking historic social media settlement over child safety",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team": {
+      "desk": "world",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-30",
+      "t": "Trump convenes Iran meeting as he considers fresh strikes",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/30/trump-prediction-markets-war-death-bets-ban": {
+      "desk": "business",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-30",
+      "t": "Trump signs ban on war and death bets on prediction markets",
+      "v": "v5"
+    },
     "https://www.axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire": {
       "desk": "world",
       "m": "claude-haiku-5-5",
