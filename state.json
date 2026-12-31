@@ -3959,6 +3959,27 @@
       "t": "America's historic homicide decline could change the fortunes of a generation",
       "v": "v5"
     },
+    "https://www.axios.com/2026/12/31/civil-rights-cold-cases-shutdown-trump": {
+      "desk": "society",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-31",
+      "t": "Trump signs law extending search for answers in hundreds of civil rights cold cases",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision": {
+      "desk": "defense",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-31",
+      "t": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/31/trump-somalia-money-bans-executive-order": {
+      "desk": "world",
+      "m": "claude-haiku-5-5",
+      "seen": "2026-12-31",
+      "t": "Trump's money ban on Somalia, a U.S. partner, goes further than limits on North Korea",
+      "v": "v5"
+    },
     "https://www.axios.com/local/denver/2026/11/09/democrats-whats-next-conference-denver-2028": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
