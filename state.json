@@ -3917,6 +3917,27 @@
       "t": "Trump names Lee Zeldin as new UN ambassador",
       "v": "v5"
     },
+    "https://www.axios.com/2027/01/01/medicaid-work-rules-illness-stress-test": {
+      "desk": "health",
+      "m": "claude-haiku-5-5",
+      "seen": "2027-01-01",
+      "t": "Sick people face stress test from Medicaid work rules",
+      "v": "v5"
+    },
+    "https://www.axios.com/2027/01/01/scoop-eisenkot-call-iran-strikes": {
+      "desk": "world",
+      "m": "claude-haiku-5-5",
+      "seen": "2027-01-01",
+      "t": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
+      "v": "v5"
+    },
+    "https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities": {
+      "desk": "defense",
+      "m": "claude-haiku-5-5",
+      "seen": "2027-01-01",
+      "t": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
+      "v": "v5"
+    },
     "https://www.axios.com/local/miami/2026/11/17/florida-2026-hispanic-voters-blue-shift-angie-nixon": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
