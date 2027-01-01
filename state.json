@@ -13,7 +13,7 @@
       "u": "https://datawrapper.dwcdn.net/JeWVK/full.png"
     },
     "https://datawrapper.dwcdn.net/PkI87/fallback.png": {
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "u": "https://datawrapper.dwcdn.net/PkI87/full.png"
     },
     "https://datawrapper.dwcdn.net/QkC47/fallback.png": {
@@ -21,7 +21,7 @@
       "u": "https://datawrapper.dwcdn.net/QkC47/full.png"
     },
     "https://datawrapper.dwcdn.net/UgNyC/fallback.png": {
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "u": "https://datawrapper.dwcdn.net/UgNyC/full.png"
     },
     "https://datawrapper.dwcdn.net/aJMW3/fallback.png": {
@@ -41,18 +41,11 @@
       "u": "https://datawrapper.dwcdn.net/fkfzQ/full.png"
     },
     "https://datawrapper.dwcdn.net/hlTrr/fallback.png": {
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "u": "https://datawrapper.dwcdn.net/hlTrr/full.png"
     }
   },
   "verdict": {
-    "https://www.axios.com/2026/11/08/scoop-mamdanis-bid-for-2028-kingmaker": {
-      "desk": "politics",
-      "m": "claude-haiku-5-5",
-      "seen": "2026-11-16",
-      "t": "Scoop: Mamdani's bid for 2028 kingmaker",
-      "v": "v5"
-    },
     "https://www.axios.com/2026/11/09/alice-huang-nvidia-jensen-megaspeed": {
       "desk": "ai",
       "m": "claude-haiku-5-5",
@@ -60,74 +53,11 @@
       "t": "What we know about the mystery woman at the center of Nvidia's spy scandal",
       "v": "v5"
     },
-    "https://www.axios.com/2026/11/09/climate-nature-energy-permitting-debate": {
-      "desk": "energy_climate",
-      "m": "claude-haiku-5-5",
-      "seen": "2026-11-16",
-      "t": "Planet-sized problems collide in permitting debate",
-      "v": "v5"
-    },
-    "https://www.axios.com/2026/11/09/conflicting-job-expectations-unemployment": {
-      "desk": "economy",
-      "m": "claude-haiku-5-5",
-      "seen": "2026-11-16",
-      "t": "Low unemployment, but job worries persist",
-      "v": "v5"
-    },
-    "https://www.axios.com/2026/11/09/congress-senioritis-lame-duck-shutdown-2026": {
-      "desk": "politics",
-      "m": "claude-haiku-5-5",
-      "seen": "2026-11-16",
-      "t": "Republicans' final weeks in power may be consumed by fights they don't want",
-      "v": "v5"
-    },
-    "https://www.axios.com/2026/11/09/democrats-make-america-healthy-again-rfk": {
-      "desk": "politics",
-      "m": "claude-haiku-5-5",
-      "seen": "2026-11-16",
-      "t": "Democrats face a tough sell with MAHA voters",
-      "v": "v5"
-    },
-    "https://www.axios.com/2026/11/09/elon-musk-midterms-risks-empire": {
-      "desk": "business",
-      "m": "claude-haiku-5-5",
-      "seen": "2026-11-16",
-      "t": "Elon Musk's empire braces for Democratic crackdown",
-      "v": "v5"
-    },
     "https://www.axios.com/2026/11/09/jensen-huang-china-spy-nvidia-fbi-doj": {
       "desk": "defense",
       "m": "claude-haiku-5-5",
       "seen": "2026-11-17",
       "t": "Sex, secrets and spies: The history of suspected honey traps",
-      "v": "v5"
-    },
-    "https://www.axios.com/2026/11/09/jensen-huang-nvidia-ceo-crisis": {
-      "desk": "ai",
-      "m": "claude-haiku-5-5",
-      "seen": "2026-11-16",
-      "t": "AI's \"too big to fail\" CEO is facing a crisis with no backup",
-      "v": "v5"
-    },
-    "https://www.axios.com/2026/11/09/jensen-huang-spy-scandal-ai": {
-      "desk": "ai",
-      "m": "claude-haiku-5-5",
-      "seen": "2026-11-16",
-      "t": "Jensen Huang spy scandal rocks AI race",
-      "v": "v5"
-    },
-    "https://www.axios.com/2026/11/09/nvidia-jensen-huang-succession-plan": {
-      "desk": "business",
-      "m": "claude-haiku-5-5",
-      "seen": "2026-11-16",
-      "t": "Nvidia has no obvious successor to Jensen Huang — and that's a problem",
-      "v": "v5"
-    },
-    "https://www.axios.com/2026/11/09/oil-yields-inflation-growth": {
-      "desk": "economy",
-      "m": "claude-haiku-5-5",
-      "seen": "2026-11-16",
-      "t": "Oil prices and bond yields no longer moving together",
       "v": "v5"
     },
     "https://www.axios.com/2026/11/09/pete-hegseth-impeachment-iran-war": {
@@ -149,20 +79,6 @@
       "m": "claude-haiku-5-5",
       "seen": "2026-11-17",
       "t": "Trump: New Iran attacks \"quite unlikely\"",
-      "v": "v5"
-    },
-    "https://www.axios.com/2026/11/09/trump-jensen-huang-nvidia": {
-      "desk": "technology",
-      "m": "claude-haiku-5-5",
-      "seen": "2026-11-16",
-      "t": "Trump backs Nvidia's Huang amid affair, spy investigation",
-      "v": "v5"
-    },
-    "https://www.axios.com/2026/11/09/ukraine-russia-zelensky-putin-peace-abu-dhabi": {
-      "desk": "world",
-      "m": "claude-haiku-5-5",
-      "seen": "2026-11-16",
-      "t": "White House cautiously upbeat about Russia-Ukraine peace talks this week",
       "v": "v5"
     },
     "https://www.axios.com/2026/11/10/ai-race-politics-slowdown": {
@@ -3213,7 +3129,7 @@
     "https://www.axios.com/2026/12/18/congress-college-sports-bill-student-athletes": {
       "desk": "society",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Congress approves explosive changes for college sports",
       "v": "v5"
     },
@@ -3290,7 +3206,7 @@
     "https://www.axios.com/2026/12/19/congress-china-ai-national-debt-social-security": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Unavoidable reckonings coming for Congress",
       "v": "v5"
     },
@@ -3318,245 +3234,245 @@
     "https://www.axios.com/2026/12/20/americas-competing-visions-jesus-ai-age-hollywood": {
       "desk": "ai",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "America's competing visions of Jesus enter the AI age",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai": {
       "desk": "ai",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Anthropic's critics say it's trying to keep the next AI breakthrough for itself",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/20/christmas-tree-farms-rising-costs": {
       "desk": "economy",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "The not-so-merry math behind Christmas tree farming",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/20/democrats-swipe-left-primary-2028": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Restless Dems see a \"swipe left\" presidential primary",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/20/democrats-target-spacex-starlink-starshield": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Democrats target SpaceX in final days of Congress",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/20/eisenkots-message-to-trump-first-meeting": {
       "desk": "world",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Eisenkot's message to Trump: I won't BS you",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/20/elissa-slotkin-ai-911-congress-regulation": {
       "desk": "ai",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Axios interview: Sen. Elissa Slotkin warns of cyber 9/11, prods Congress to act",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/20/sarah-huckabee-sanders-2028-buzz": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Sarah Huckabee Sanders creates buzz about a 2028 run",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/20/vance-murdoch-sabotage-2028": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Vance allies think Murdoch outlets are trying to sabotage the VP",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia": {
       "desk": "ai",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "House sends China chip sales crackdown to Trump's desk",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/21/interest-rates-corporate-america": {
       "desk": "economy",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Why higher rates might pack less punch for corporate America",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/21/measles-vaccines-adults-protection": {
       "desk": "health",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Some adults may need more measles protection",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/21/netanyahu-claims-ordered-iran-strike-eisenkot": {
       "desk": "world",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Netanyahu claims he ordered Iran strike on eve of Eisenkot's swearing-in",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model": {
       "desk": "ai",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models": {
       "desk": "ai",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "SCOOP: OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/21/spread-wealth-stocks-trump-accounts": {
       "desk": "economy",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Behind the Curtain: How to spread American wealth",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/21/students-2028-poll-el-sayed-vance": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Exclusive poll: El-Sayed, Vance top college students' '28 picks",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/21/trump-mcentee-2028-buzz": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Scoop: Trump \"attaboy\" call for former aide Johnny McEntee amid 2028 buzz",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/22/ai-chatbots-santa-claus": {
       "desk": "ai",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "When Santa becomes a chatbot",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research": {
       "desk": "ai",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Scoop: Anthropic's AI pause isn't actually slowing it down",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/22/assassinated-scientist-iran-chemical-weapons": {
       "desk": "defense",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Assassinated scientist led Iran's chemical weapons effort, sources say",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/22/cdc-measles-plan-elimination-status": {
       "desk": "health",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "The U.S. lost measles elimination status. The CDC pitched a plan to get it back.",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/22/health-care-costs-unfinished-business-congress": {
       "desk": "health",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "The unfinished business on health care costs",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/22/national-popular-vote-compact-electoral-college": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Scoop: GOP mobilizes to save Electoral College",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws": {
       "desk": "ai",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Trump bets old laws can contain new AI threats",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/22/trump-eisenkot-meeting-netanyahu": {
       "desk": "world",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Trump to size up Eisenkot and his staying power at their first meeting",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Exclusive: Trump names Jarrod Agen as White House communications director",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/22/trump-red-cross-sale-presidents-library-foundation": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Red Cross blindsided by Trump's plan to buy its headquarters",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/22/vance-2028-turning-point-republican-critics": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Vance under siege after tough Turning Point",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/23/ai-encryption-survival-clock": {
       "desk": "technology",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Scoop: New AI breakthroughs cut encryption's survival clock",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/23/democrats-trump-red-cross-white-house": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Democrats draw a line at the Red Cross",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/23/eisenkot-trump-iran-chemical-weapons": {
       "desk": "world",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Eisenkot says he and Trump agreed to thwart Iran's  chemical weapons program",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes": {
       "desk": "world",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate": {
       "desk": "energy_climate",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents": {
       "desk": "ai",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Why AI giants publicize their own nightmares",
       "v": "v5"
     },
@@ -3570,421 +3486,435 @@
     "https://www.axios.com/2026/12/23/vance-luke-schroeder-taylor-van-kirk": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Exclusive: Taylor Van Kirk leaves V.P. office for private sector",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire": {
       "desk": "world",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/24/instagram-senate-talarico-el-sayed-tiktok": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "The Senate's new Instagram celebrities",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks": {
       "desk": "technology",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Santa's new helpers: Robots, AI and autonomous trucks",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/24/spacex-admits-throttling-ukraine-starlink": {
       "desk": "technology",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "SpaceX admits to throttling Ukraine's Starlink, hampering its defenses",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/24/superintelligence-were-not-ready": {
       "desk": "ai",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Superintelligence is here, and we're not ready",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/24/witkoff-backchannel-taliban-pakistan-missing-american-habibi": {
       "desk": "world",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Witkoff's secret Taliban talks uncovered missing American's fate",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/25/america-shrinking-christmas-table-family-seniors": {
       "desk": "society",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "America's Christmas table is changing as families grow smaller, older and estranged",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/25/christmas-fewer-children-diverse-shrinking": {
       "desk": "society",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "How America's shrinking child population is reshaping Christmas traditions",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/25/sad-christmas-music-why-we-like": {
       "desk": "society",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Why sad Christmas songs make us feel good",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt": {
       "desk": "ai",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Congress \"literally can't keep up\" with all the AI bills",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility": {
       "desk": "ai",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Workers don't want to be AI's fall guy",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/26/gun-sales-midterms-ai-2027": {
       "desk": "society",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Americans are arming up for an uncertain 2027",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander": {
       "desk": "defense",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "IDF targets Hezbollah's top military commander, Israeli officials say",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/26/kwanzaa-holiday-black-history": {
       "desk": "society",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Kwanzaa turns 60 amid renewed battles over Black history and identity",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/27/cancer-vaccines-2026": {
       "desk": "health",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Cancer treatments leapt forward in 2026",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts": {
       "desk": "ai",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "AI is done waiting for your prompts, heralding a new era",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion": {
       "desk": "technology",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Exclusive: Trump warns chip bill could lead to World War III",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill": {
       "desk": "technology",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Trump reverses course, says he will not sign chip export bill",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Trump wants to stop Americans from sending money to Somalia",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks": {
       "desk": "world",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/27/women-congress-republicans-democrats-record-number": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "GOP women call out \"boys' club\" after midterm losses",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/28/ai-labs-politics-public-china": {
       "desk": "ai",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "How to master AI's five parallel universes",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/28/china-russia-cuba-us-strikes": {
       "desk": "world",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "China, Russia condemn U.S. strikes on Cuba, pledge support for Havana",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/28/cuba-democrats-trump-war-powers-congress-jeffries": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Inside Democrats' game plan to fight Trump on Cuba",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/28/cuba-drone-program-us-strikes": {
       "desk": "defense",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Photos show Cuba's \"somewhat crude\" drone arsenal",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/28/cuba-trump-attack-strike-weapons": {
       "desk": "defense",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Trump cites Cuba's weapons development in defending U.S. strikes",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response": {
       "desk": "world",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Cuba severs diplomatic ties with U.S. after \"completely unjustified\" attack",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/28/electricity-trends-energy-permitting": {
       "desk": "energy_climate",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "The electricity trends driving America's energy future",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/28/muslim-lds-sikh-hate-crimes-2026": {
       "desk": "society",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Exclusive: Hate crimes jump in multiple categories in 2026",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/28/religion-schools-classroom-midterms-evangelicals": {
       "desk": "society",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Democrats wield new power over public school classrooms",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/28/trump-cuba-attack-strikes-drones": {
       "desk": "defense",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Trump orders \"precision strikes\" on attack drone sites in Cuba",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/28/trump-cuba-congress-war-powers": {
       "desk": "defense",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Trump, lawmakers clash over Cuba strike notifications",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions": {
       "desk": "world",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Trump's Cuba strikes draw Republican cheers and rebukes",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/28/trump-cuba-strikes-iran-war-rhetoric": {
       "desk": "world",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Trump is talking about Cuba like he talked about Iran",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/28/trump-cuba-strikes-us-energy-threat": {
       "desk": "energy_climate",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Energy analysts are skeptical of White House claims that Cuba posed risks to U.S. energy",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing": {
       "desk": "ai",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool": {
       "desk": "ai",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/29/josh-shapiro-minimum-wage-2028-pennsylvania": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Shapiro faces the left in first big 2028 test",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/29/stocks-5-key-questions-2027": {
       "desk": "business",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Five key questions the market faces in 2027",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/29/supreme-court-reform-democrats-congress": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Democrats' Supreme Court reform push gains midterm momentum",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/29/trump-cuba-attack-regime-change": {
       "desk": "defense",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "\"He got a taste for blood\": Inside Trump's Cuba attack plans",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/29/trump-cuba-strikes-un-security-council-mike-waltz": {
       "desk": "world",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "U.S. allies and foes unite at UN against Trump's Cuba strikes",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel": {
       "desk": "world",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/29/white-house-space-national-security-strategy": {
       "desk": "defense",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "White House: US prepared to \"destroy\" space threats",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/30/ai-language-models-drive-car-test": {
       "desk": "ai",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "AI models are teaching themselves to drive real cars",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/30/google-trends-2026-iran-world-cup-trump-ai": {
       "desk": "society",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "The stories that captured America's attention in 2026",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/30/ipo-market-spacex-anthropic-openai": {
       "desk": "business",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "The 2026 IPO market was top-heavy",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/30/medicare-for-all-democrats-2028-presidential-primary": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Medicare for All faces an uncertain 2028 fate among Democrats",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement": {
       "desk": "technology",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Snap joins Meta in striking historic social media settlement over child safety",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team": {
       "desk": "world",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Trump convenes Iran meeting as he considers fresh strikes",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/30/trump-prediction-markets-war-death-bets-ban": {
       "desk": "business",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Trump signs ban on war and death bets on prediction markets",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire": {
       "desk": "world",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Trump and Putin discuss final steps of fragile holiday truce",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia": {
+      "desk": "technology",
+      "m": "claude-haiku-5-5",
+      "seen": "2027-01-01",
+      "t": "Virginia is the 5th state this month to declare a cyber emergency",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/31/ai-medical-cures-discovery-research": {
       "desk": "ai",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "AI's road to new medical cures",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/31/american-optimism-2027-polling": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Democrats and Republicans are looking to 2027 with surprisingly similar hope",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/31/americas-historic-crime-decline-hope-2026": {
       "desk": "society",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "America's historic homicide decline could change the fortunes of a generation",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/31/civil-rights-cold-cases-shutdown-trump": {
       "desk": "society",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Trump signs law extending search for answers in hundreds of civil rights cold cases",
+      "v": "v5"
+    },
+    "https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2027-01-01",
+      "t": "Trump revives a Red Scare law that sought to outlaw an American political party",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision": {
       "desk": "defense",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
       "v": "v5"
     },
     "https://www.axios.com/2026/12/31/trump-somalia-money-bans-executive-order": {
       "desk": "world",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Trump's money ban on Somalia, a U.S. partner, goes further than limits on North Korea",
       "v": "v5"
     },
-    "https://www.axios.com/local/denver/2026/11/09/democrats-whats-next-conference-denver-2028": {
-      "desk": "politics",
+    "https://www.axios.com/2026/12/31/trump-zeldin-un-ambassador": {
+      "desk": "world",
       "m": "claude-haiku-5-5",
-      "seen": "2026-11-16",
-      "t": "Democrats' 2028 presidential auditions begin in Denver",
+      "seen": "2027-01-01",
+      "t": "Trump names Lee Zeldin as new UN ambassador",
       "v": "v5"
     },
     "https://www.axios.com/local/miami/2026/11/17/florida-2026-hispanic-voters-blue-shift-angie-nixon": {
@@ -3997,7 +3927,7 @@
     "https://www.axios.com/local/miami/2026/12/28/why-cuban-americans-in-miami-are-celebrating-trump-strike-cuba": {
       "desk": "world",
       "m": "claude-haiku-5-5",
-      "seen": "2026-12-31",
+      "seen": "2027-01-01",
       "t": "Why Cuban Americans are celebrating Trump's Cuba strike",
       "v": "v5"
     },
