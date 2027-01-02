@@ -3808,6 +3808,27 @@
       "t": "U.S. and Israel launch major strikes against Iran",
       "v": "v5"
     },
+    "https://www.axios.com/2027/01/02/house-democrats-2027-congress-legislative-agenda": {
+      "desk": "politics",
+      "m": "claude-haiku-5-5",
+      "seen": "2027-01-02",
+      "t": "Iran, AI and Insulin: House Democrats plot their first 25 votes back in power",
+      "v": "v5"
+    },
+    "https://www.axios.com/2027/01/02/trump-iran-strikes-gulf-allies-retaliation": {
+      "desk": "world",
+      "m": "claude-haiku-5-5",
+      "seen": "2027-01-02",
+      "t": "Gulf leaders urged Trump not to strike Iran. Now their region faces retaliation.",
+      "v": "v5"
+    },
+    "https://www.axios.com/2027/01/02/us-iran-island-moab-c130": {
+      "desk": "defense",
+      "m": "claude-haiku-5-5",
+      "seen": "2027-01-02",
+      "t": "What to know about the \"Mother of All Bombs\" the U.S. dropped on Iran",
+      "v": "v5"
+    },
     "https://www.axios.com/local/miami/2026/11/17/florida-2026-hispanic-voters-blue-shift-angie-nixon": {
       "desk": "politics",
       "m": "claude-haiku-5-5",
